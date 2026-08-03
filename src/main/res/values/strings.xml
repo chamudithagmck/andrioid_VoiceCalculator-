@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Voice Calculator</string>
+
+    <string name="speech_prompt">Say something&#8230;</string>
+    <string name="speech_not_supported">Sorry! Your device doesn\'t support speech input</string>
+
+    <string name="interstitial_full">ca-app-pub-1467732461552765/5865401749</string>
+    <string name="banner">ca-app-pub-1467732461552765/7370055107</string>
+</resources>
