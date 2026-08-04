@@ -26,6 +26,17 @@ A voice-responsive utility application for Android that enables users to perform
 * **Minimum SDK:** 21 (Android 5.0 Lollipop) 
 * **Target SDK:** 34 (Android 14)
 
+ ## 📸 Screenshots
+
+
+<p align="center">
+  <img src="?raw=true" width="250" alt="Screen 1">
+  <img src="" width="250" alt="Screen 2">
+  <img src="" width="250" alt="Screen 3">
+</p>
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
