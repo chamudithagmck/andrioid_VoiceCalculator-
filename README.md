@@ -30,9 +30,9 @@ A voice-responsive utility application for Android that enables users to perform
 
 
 <p align="center">
-  <img src="?raw=true" width="250" alt="Screen 1">
-  <img src="" width="250" alt="Screen 2">
-  <img src="" width="250" alt="Screen 3">
+  <img src="https://github.com/chamudithagmck/andrioid_VoiceCalculator-/blob/main/8.jpg?raw=true" width="250" alt="Screen 1">
+  <img src="https://github.com/chamudithagmck/andrioid_VoiceCalculator-/blob/main/6.jpg?raw=true" width="250" alt="Screen 2">
+  <img src="https://github.com/chamudithagmck/andrioid_VoiceCalculator-/blob/main/7.jpg?raw=true" width="250" alt="Screen 3">
 </p>
 
 ---
